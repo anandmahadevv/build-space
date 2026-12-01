@@ -1,0 +1,8 @@
+# Follow-up protocol
+
+This protocol was written after examining the original exploratory pilot study and before the follow-up analysis. It is a local analysis plan, without external preregistration.
+
+- Primary comparison: fuel weight 8 versus zero on the fresh primary bank 61000–61159 at 6 m/s outward drift and no thrust loss. Both original policies are frozen. Report paired risk differences with a two-way bootstrap over matched training runs and shared scenario seeds. The analysis reports the fixed-bank rates as well.
+- Secondary analysis: drift sweep, early outward speed and displacement at 2 s, and comparison against fuel-weight 8 trained with 0/2/4 m/s outward drift. The drift-trained arm uses the same optimizer, parameterization, nominal starts, reward weights and update budget. Temporary thrust loss is a secondary diagnostic.
+- Gymnasium: independently optimize six controller instances for each of six command-cost weights with 40 updates. Select the minimum-cost nonzero weight whose validation safety is within five percentage points of zero and whose command cost is lower. Validation uses cases 54000–54031. After selection, evaluate the selected and zero-weight arms on cases 56000–56095 at wind powers 0, 6, 12 and 18. Gymnasium's wind stress differs from initial drift in the primary simulator. The primary Gymnasium contrast for the follow-up is wind 18. If no weight qualifies, report that outcome without changing the matching tolerance or candidate set.
+- Report all tested arms, limits of near matching, Monte Carlo uncertainty, and raw paired rows. Resampling reflects variation in this protocol's seed banks and optimizer starts. It does not cover alternative physics or model families.

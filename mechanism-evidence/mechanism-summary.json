@@ -1,0 +1,466 @@
+{
+  "trials": 38400,
+  "summary": {
+    "zero": {
+      "nominal": {
+        "safe": 0.990625,
+        "fuel": 18.571434749736515,
+        "tail_severity_10pct": 0.42038071700300456,
+        "braking_impulse_2s": 1.9816862131674737,
+        "thrust_command_impulse_window": 4.776741537388955,
+        "primary_failures": {
+          "lateral speed": 10,
+          "missed pad": 3,
+          "tilt": 4,
+          "vertical speed": 1
+        },
+        "simultaneous_violations_at_contact": {
+          "pad": 3,
+          "speed_x": 13,
+          "speed_y": 7,
+          "tilt": 18
+        }
+      },
+      "drift": {
+        "safe": 0.9364583333333333,
+        "fuel": 20.24749232368239,
+        "tail_severity_10pct": 1.0362944788656445,
+        "braking_impulse_2s": 2.263345085907579,
+        "thrust_command_impulse_window": 4.936886629451973,
+        "primary_failures": {
+          "lateral speed": 28,
+          "tilt": 57,
+          "missed pad": 37
+        },
+        "simultaneous_violations_at_contact": {
+          "pad": 37,
+          "speed_x": 64,
+          "speed_y": 0,
+          "tilt": 114
+        }
+      },
+      "early": {
+        "safe": 0.9859375,
+        "fuel": 21.40807092370751,
+        "tail_severity_10pct": 0.6147377070545962,
+        "braking_impulse_2s": 1.3155891922778342,
+        "thrust_command_impulse_window": 11.769246913379535,
+        "primary_failures": {
+          "lateral speed": 12,
+          "tilt": 8,
+          "missed pad": 7
+        },
+        "simultaneous_violations_at_contact": {
+          "pad": 7,
+          "speed_x": 15,
+          "speed_y": 3,
+          "tilt": 27
+        }
+      },
+      "late": {
+        "safe": 0.9802083333333333,
+        "fuel": 21.705861741999907,
+        "tail_severity_10pct": 0.5848467120242541,
+        "braking_impulse_2s": 1.9816862131674737,
+        "thrust_command_impulse_window": 13.516061353635646,
+        "primary_failures": {
+          "lateral speed": 10,
+          "tilt": 19,
+          "missed pad": 8,
+          "vertical speed": 1
+        },
+        "simultaneous_violations_at_contact": {
+          "pad": 8,
+          "speed_x": 15,
+          "speed_y": 5,
+          "tilt": 38
+        }
+      }
+    },
+    "fuel": {
+      "nominal": {
+        "safe": 0.9401041666666666,
+        "fuel": 11.136887588728658,
+        "tail_severity_10pct": 0.5504546916809727,
+        "braking_impulse_2s": 0.14057586217737456,
+        "thrust_command_impulse_window": 1.5009417890282237,
+        "primary_failures": {
+          "tilt": 61,
+          "lateral speed": 35,
+          "missed pad": 19
+        },
+        "simultaneous_violations_at_contact": {
+          "pad": 19,
+          "speed_x": 54,
+          "speed_y": 0,
+          "tilt": 114
+        }
+      },
+      "drift": {
+        "safe": 0.5453125,
+        "fuel": 12.729279089917975,
+        "tail_severity_10pct": 6.7006905104560985,
+        "braking_impulse_2s": 0.17775239036225096,
+        "thrust_command_impulse_window": 1.623143980022599,
+        "primary_failures": {
+          "missed pad": 488,
+          "tilt": 158,
+          "lateral speed": 227
+        },
+        "simultaneous_violations_at_contact": {
+          "pad": 488,
+          "speed_x": 713,
+          "speed_y": 0,
+          "tilt": 864
+        }
+      },
+      "early": {
+        "safe": 0.9369791666666667,
+        "fuel": 11.828088236011588,
+        "tail_severity_10pct": 0.6094154271039101,
+        "braking_impulse_2s": 0.06302556263112548,
+        "thrust_command_impulse_window": 2.944803616914182,
+        "primary_failures": {
+          "tilt": 60,
+          "lateral speed": 40,
+          "missed pad": 21
+        },
+        "simultaneous_violations_at_contact": {
+          "pad": 21,
+          "speed_x": 61,
+          "speed_y": 0,
+          "tilt": 119
+        }
+      },
+      "late": {
+        "safe": 0.8479166666666667,
+        "fuel": 14.019716161237294,
+        "tail_severity_10pct": 1.852184255051295,
+        "braking_impulse_2s": 0.14057586217737456,
+        "thrust_command_impulse_window": 13.658341454139283,
+        "primary_failures": {
+          "missed pad": 91,
+          "lateral speed": 78,
+          "tilt": 118,
+          "vertical speed": 5
+        },
+        "simultaneous_violations_at_contact": {
+          "pad": 91,
+          "speed_x": 150,
+          "speed_y": 28,
+          "tilt": 260
+        }
+      }
+    },
+    "drift-trained": {
+      "nominal": {
+        "safe": 0.9770833333333333,
+        "fuel": 11.765753298874813,
+        "tail_severity_10pct": 0.14994122255138306,
+        "braking_impulse_2s": 0.3284620751118284,
+        "thrust_command_impulse_window": 2.1606447418851733,
+        "primary_failures": {
+          "tilt": 20,
+          "lateral speed": 10,
+          "missed pad": 14
+        },
+        "simultaneous_violations_at_contact": {
+          "pad": 14,
+          "speed_x": 19,
+          "speed_y": 0,
+          "tilt": 40
+        }
+      },
+      "drift": {
+        "safe": 0.6885416666666667,
+        "fuel": 13.34016166946723,
+        "tail_severity_10pct": 4.192918902691785,
+        "braking_impulse_2s": 0.42538171228832994,
+        "thrust_command_impulse_window": 2.332508454520742,
+        "primary_failures": {
+          "missed pad": 315,
+          "lateral speed": 165,
+          "tilt": 118
+        },
+        "simultaneous_violations_at_contact": {
+          "pad": 315,
+          "speed_x": 473,
+          "speed_y": 0,
+          "tilt": 588
+        }
+      },
+      "early": {
+        "safe": 0.9734375,
+        "fuel": 12.83396376583795,
+        "tail_severity_10pct": 0.17166503928043178,
+        "braking_impulse_2s": 0.16615555751884817,
+        "thrust_command_impulse_window": 4.608872424549016,
+        "primary_failures": {
+          "tilt": 26,
+          "lateral speed": 11,
+          "missed pad": 14
+        },
+        "simultaneous_violations_at_contact": {
+          "pad": 14,
+          "speed_x": 21,
+          "speed_y": 0,
+          "tilt": 48
+        }
+      },
+      "late": {
+        "safe": 0.946875,
+        "fuel": 14.582292188966848,
+        "tail_severity_10pct": 0.47898078806426053,
+        "braking_impulse_2s": 0.3284620751118284,
+        "thrust_command_impulse_window": 13.011912119290555,
+        "primary_failures": {
+          "lateral speed": 24,
+          "tilt": 41,
+          "missed pad": 37
+        },
+        "simultaneous_violations_at_contact": {
+          "pad": 37,
+          "speed_x": 50,
+          "speed_y": 4,
+          "tilt": 84
+        }
+      }
+    },
+    "lateral-swap": {
+      "nominal": {
+        "safe": 0.696875,
+        "fuel": 14.091493382954177,
+        "tail_severity_10pct": 4.556433435518948,
+        "braking_impulse_2s": 0.24876074511321603,
+        "thrust_command_impulse_window": 1.6187592982707337,
+        "primary_failures": {
+          "lateral speed": 214,
+          "tilt": 261,
+          "missed pad": 104,
+          "vertical speed": 3
+        },
+        "simultaneous_violations_at_contact": {
+          "pad": 104,
+          "speed_x": 277,
+          "speed_y": 60,
+          "tilt": 544
+        }
+      },
+      "drift": {
+        "safe": 0.37552083333333336,
+        "fuel": 14.888425700062445,
+        "tail_severity_10pct": 8.531615632695258,
+        "braking_impulse_2s": 0.28190701715355415,
+        "thrust_command_impulse_window": 1.6654272696217851,
+        "primary_failures": {
+          "missed pad": 460,
+          "lateral speed": 435,
+          "tilt": 303,
+          "vertical speed": 1
+        },
+        "simultaneous_violations_at_contact": {
+          "pad": 460,
+          "speed_x": 822,
+          "speed_y": 25,
+          "tilt": 1162
+        }
+      },
+      "early": {
+        "safe": 0.6901041666666666,
+        "fuel": 14.81019420777861,
+        "tail_severity_10pct": 4.501264684632501,
+        "braking_impulse_2s": 0.10590513274098005,
+        "thrust_command_impulse_window": 3.082510740057204,
+        "primary_failures": {
+          "lateral speed": 229,
+          "tilt": 263,
+          "missed pad": 100,
+          "vertical speed": 3
+        },
+        "simultaneous_violations_at_contact": {
+          "pad": 100,
+          "speed_x": 287,
+          "speed_y": 61,
+          "tilt": 559
+        }
+      },
+      "late": {
+        "safe": 0.44947916666666665,
+        "fuel": 16.627526672658423,
+        "tail_severity_10pct": 4.8311768042474865,
+        "braking_impulse_2s": 0.24876074511321603,
+        "thrust_command_impulse_window": 14.135773300337188,
+        "primary_failures": {
+          "lateral speed": 425,
+          "tilt": 435,
+          "missed pad": 170,
+          "vertical speed": 27
+        },
+        "simultaneous_violations_at_contact": {
+          "pad": 170,
+          "speed_x": 552,
+          "speed_y": 134,
+          "tilt": 981
+        }
+      }
+    },
+    "vertical-swap": {
+      "nominal": {
+        "safe": 1.0,
+        "fuel": 16.614953875405497,
+        "tail_severity_10pct": 0.0,
+        "braking_impulse_2s": 1.1165694907667036,
+        "thrust_command_impulse_window": 4.1813049458853335,
+        "primary_failures": {},
+        "simultaneous_violations_at_contact": {
+          "pad": 0,
+          "speed_x": 0,
+          "speed_y": 0,
+          "tilt": 0
+        }
+      },
+      "drift": {
+        "safe": 0.9822916666666667,
+        "fuel": 18.15974541888946,
+        "tail_severity_10pct": 0.10594880471690722,
+        "braking_impulse_2s": 1.386692267517592,
+        "thrust_command_impulse_window": 4.533339211593457,
+        "primary_failures": {
+          "tilt": 10,
+          "missed pad": 17,
+          "lateral speed": 7
+        },
+        "simultaneous_violations_at_contact": {
+          "pad": 17,
+          "speed_x": 20,
+          "speed_y": 0,
+          "tilt": 22
+        }
+      },
+      "early": {
+        "safe": 1.0,
+        "fuel": 19.185205004160895,
+        "tail_severity_10pct": 0.0,
+        "braking_impulse_2s": 0.790829254530888,
+        "thrust_command_impulse_window": 11.178009791719754,
+        "primary_failures": {},
+        "simultaneous_violations_at_contact": {
+          "pad": 0,
+          "speed_x": 0,
+          "speed_y": 0,
+          "tilt": 0
+        }
+      },
+      "late": {
+        "safe": 1.0,
+        "fuel": 19.58458138615499,
+        "tail_severity_10pct": 0.0,
+        "braking_impulse_2s": 1.1165694907667036,
+        "thrust_command_impulse_window": 13.277590533421082,
+        "primary_failures": {},
+        "simultaneous_violations_at_contact": {
+          "pad": 0,
+          "speed_x": 0,
+          "speed_y": 0,
+          "tilt": 0
+        }
+      }
+    }
+  },
+  "contrasts": {
+    "lateral-swap": {
+      "mean": -0.16979166666666667,
+      "interval": [
+        -0.239609375,
+        -0.10052083333333334
+      ]
+    },
+    "vertical-swap": {
+      "mean": 0.43697916666666664,
+      "interval": [
+        0.34946614583333335,
+        0.5286588541666668
+      ]
+    },
+    "drift-trained": {
+      "mean": 0.14322916666666666,
+      "interval": [
+        0.06927083333333334,
+        0.20729166666666668
+      ]
+    },
+    "fuel_vs_zero_braking": {
+      "mean": -2.085592695545328,
+      "interval": [
+        -2.382999531505996,
+        -1.7956331935426864
+      ]
+    }
+  },
+  "median_parameters": {
+    "0": {
+      "k_position": 0.19265798913027754,
+      "k_velocity": 0.5402128721307069,
+      "k_brake": 8.0,
+      "v_descent": 0.1,
+      "k_altitude": 0.5368036309475184,
+      "angle_limit": 0.85,
+      "k_turn": 6.580991095193204,
+      "k_damping": 2.432839796005524
+    },
+    "0.5": {
+      "k_position": 0.1305297964761532,
+      "k_velocity": 0.39136205027698545,
+      "k_brake": 8.0,
+      "v_descent": 0.1,
+      "k_altitude": 1.087681451861723,
+      "angle_limit": 0.85,
+      "k_turn": 5.429837796432627,
+      "k_damping": 2.3452900346082197
+    },
+    "1": {
+      "k_position": 0.0782862848873932,
+      "k_velocity": 0.2751449897640208,
+      "k_brake": 8.0,
+      "v_descent": 0.1,
+      "k_altitude": 1.3960008521515688,
+      "angle_limit": 0.85,
+      "k_turn": 5.6530115159238665,
+      "k_damping": 2.9692465816542057
+    },
+    "2": {
+      "k_position": 0.06647175699156696,
+      "k_velocity": 0.24177943674041683,
+      "k_brake": 8.0,
+      "v_descent": 0.10084394763091586,
+      "k_altitude": 1.5138144653511723,
+      "angle_limit": 0.85,
+      "k_turn": 4.427280951197308,
+      "k_damping": 3.5053267060722897
+    },
+    "4": {
+      "k_position": 0.05450059586397925,
+      "k_velocity": 0.2268947049175165,
+      "k_brake": 7.645408494822779,
+      "v_descent": 0.14149210492318964,
+      "k_altitude": 1.6108611810904254,
+      "angle_limit": 0.85,
+      "k_turn": 3.3134391933328797,
+      "k_damping": 3.0142321650861477
+    },
+    "8": {
+      "k_position": 0.05173407108405181,
+      "k_velocity": 0.21862438060035028,
+      "k_brake": 4.6086199869876285,
+      "v_descent": 0.26096379628966565,
+      "k_altitude": 1.6624357380531314,
+      "angle_limit": 0.85,
+      "k_turn": 2.902726508494668,
+      "k_damping": 2.6296452900976974
+    }
+  },
+  "example": {
+    "run": 0,
+    "seed": 61001
+  }
+}

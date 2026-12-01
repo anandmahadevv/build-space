@@ -1,0 +1,72 @@
+Lunar Landing Lab | Exploratory mechanism follow-up
+
+The follow-up reuses 12 frozen, paired optimizer runs and 160 shared
+test starts per run. It is an exploratory analysis of the existing
+custom-simulator confirmation bank. The parameter substitutions are
+counterfactual interventions on those frozen controllers, not retraining.
+
+Finding under 6 m/s outward initial drift
+  Fuel 0                                      93.6% safe
+  Fuel 8                                      54.5% safe, 12.7% fuel
+  Fuel 8 trained on a mix of initial drift    68.9% safe, 13.3% fuel
+  Fuel 8 with Fuel 0 lateral/attitude block   37.6% safe, 14.9% fuel
+  Fuel 8 with Fuel 0 vertical-descent block   98.2% safe, 18.2% fuel
+
+Replacing the vertical block gained 43.7 percentage points versus Fuel 8
+(paired 95% bootstrap interval 34.9 to 52.9). Replacing the lateral block
+lost 17.0 percentage points (interval -24.0 to -10.1). These are effects
+of joint block substitutions within the simulator. Gains and controller
+blocks interact. The design does not identify the contribution of any
+single coefficient or establish a general result for learning algorithms.
+
+The median horizontal position and velocity gains decreased from
+0.193 and 0.540 at Fuel 0 to 0.052 and 0.219 at Fuel 8. Despite that
+association, the lateral block substitution did not recover success.
+Fuel 8 produced 2.09 m/s less integrated inward braking acceleration in
+the first two seconds of drift (interval 1.80 to 2.38 m/s less).
+
+Fuel 8: 94.0% nominal, 93.7% with the 75% thrust loss from 1.2 to 3.2 s,
+and 84.8% with the same loss from 8 to 10 s. The early and later windows
+are fixed in simulation time. Trajectories can terminate during a window.
+The tested early-loss result therefore cannot establish general tolerance
+to thrust loss.
+
+The failure-mode table uses the simulator's first violated criterion:
+timeout, missed pad, lateral speed, vertical speed, then tilt. Separate
+CSV flags allow overlapping violations measured at touchdown. Among
+873 Fuel 8 drift failures, the first violation was missed pad in 488,
+lateral speed in 227 and tilt in 158. Contact-limit ratios are
+|x|/6, |vx|/1.6, |vy|/2.7 and |angle|/0.23. Severity is the greatest
+positive exceedance above these normalized limits on contact. A timeout
+receives at least one severity unit and uses the largest unshifted
+terminal ratio. The worst-decile mean is descriptive and depends on
+this choice of severity and timeout penalty.
+
+Reproduce from the archive root
+  node mechanism-study.cjs
+  python -m pip install numpy==2.5.5 matplotlib==3.10.9
+  python plot-mechanism.py
+
+The single illustrated replay is the first ordered run and seed for which
+both original arms succeed nominally and only Fuel 0 succeeds under drift.
+It illustrates the comparison and is not a representative-effect estimate.
+
+Proposed next experiment: Gymnasium PPO comparison
+  Use LunarLander-v3 continuous control, PPO, six fuel weights
+  (0, 0.05, 0.1, 0.2, 0.5, 1.0), and 12 paired optimizer seeds.
+  Define a command-cost unit before training. Remove or retain the built-in
+  engine penalty consistently and document the resulting reward. Record
+  thrust command use separately from simulator reward.
+  Use a fixed transition budget per run and train, validation and final
+  scenario banks with disjoint identifiers. Choose the transition budget
+  using a separate pilot study and lock it before the comparison.
+  Add one candidate with high fuel penalty and randomized training wind.
+  Validate candidate selection on nominal reliability and command cost;
+  freeze selected checkpoints before stress testing. Report all sweep
+  points, including low-reliability points and failed matching.
+  Use paired absolute success differences, mean command cost per attempt,
+  failure-mode counts and tail severity. Report the analysis as restricted
+  to the chosen simulator, controller class and disturbance distribution.
+
+This PPO protocol is a design for a later run. The supplied evidence consists
+of the custom-simulator mechanism experiment above.
